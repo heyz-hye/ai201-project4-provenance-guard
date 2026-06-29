@@ -1,0 +1,8 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+audit_log.jsonl
+*.db
+*.sqlite3
